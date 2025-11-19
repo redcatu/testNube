@@ -1,0 +1,36 @@
+C:\Users\MSI THIN\OneDrive\ProgramacionWebII_VisualStudio\Railway Nube\Railway Nube\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\MSI THIN\OneDrive\ProgramacionWebII_VisualStudio\Railway Nube\Railway Nube\bin\Debug\net8.0\appsettings.json
+C:\Users\MSI THIN\OneDrive\ProgramacionWebII_VisualStudio\Railway Nube\Railway Nube\bin\Debug\net8.0\Railway Nube.staticwebassets.endpoints.json
+C:\Users\MSI THIN\OneDrive\ProgramacionWebII_VisualStudio\Railway Nube\Railway Nube\bin\Debug\net8.0\Railway Nube.exe
+C:\Users\MSI THIN\OneDrive\ProgramacionWebII_VisualStudio\Railway Nube\Railway Nube\bin\Debug\net8.0\Railway Nube.deps.json
+C:\Users\MSI THIN\OneDrive\ProgramacionWebII_VisualStudio\Railway Nube\Railway Nube\bin\Debug\net8.0\Railway Nube.runtimeconfig.json
+C:\Users\MSI THIN\OneDrive\ProgramacionWebII_VisualStudio\Railway Nube\Railway Nube\bin\Debug\net8.0\Railway Nube.dll
+C:\Users\MSI THIN\OneDrive\ProgramacionWebII_VisualStudio\Railway Nube\Railway Nube\bin\Debug\net8.0\Railway Nube.pdb
+C:\Users\MSI THIN\OneDrive\ProgramacionWebII_VisualStudio\Railway Nube\Railway Nube\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\MSI THIN\OneDrive\ProgramacionWebII_VisualStudio\Railway Nube\Railway Nube\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\MSI THIN\OneDrive\ProgramacionWebII_VisualStudio\Railway Nube\Railway Nube\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\MSI THIN\OneDrive\ProgramacionWebII_VisualStudio\Railway Nube\Railway Nube\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\MSI THIN\OneDrive\ProgramacionWebII_VisualStudio\Railway Nube\Railway Nube\obj\Debug\net8.0\Railway Nube.csproj.AssemblyReference.cache
+C:\Users\MSI THIN\OneDrive\ProgramacionWebII_VisualStudio\Railway Nube\Railway Nube\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\MSI THIN\OneDrive\ProgramacionWebII_VisualStudio\Railway Nube\Railway Nube\obj\Debug\net8.0\Railway Nube.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MSI THIN\OneDrive\ProgramacionWebII_VisualStudio\Railway Nube\Railway Nube\obj\Debug\net8.0\Railway Nube.AssemblyInfoInputs.cache
+C:\Users\MSI THIN\OneDrive\ProgramacionWebII_VisualStudio\Railway Nube\Railway Nube\obj\Debug\net8.0\Railway Nube.AssemblyInfo.cs
+C:\Users\MSI THIN\OneDrive\ProgramacionWebII_VisualStudio\Railway Nube\Railway Nube\obj\Debug\net8.0\Railway Nube.csproj.CoreCompileInputs.cache
+C:\Users\MSI THIN\OneDrive\ProgramacionWebII_VisualStudio\Railway Nube\Railway Nube\obj\Debug\net8.0\Railway Nube.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\MSI THIN\OneDrive\ProgramacionWebII_VisualStudio\Railway Nube\Railway Nube\obj\Debug\net8.0\Railway Nube.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\MSI THIN\OneDrive\ProgramacionWebII_VisualStudio\Railway Nube\Railway Nube\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\MSI THIN\OneDrive\ProgramacionWebII_VisualStudio\Railway Nube\Railway Nube\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\MSI THIN\OneDrive\ProgramacionWebII_VisualStudio\Railway Nube\Railway Nube\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\MSI THIN\OneDrive\ProgramacionWebII_VisualStudio\Railway Nube\Railway Nube\obj\Debug\net8.0\scopedcss\bundle\Railway Nube.styles.css
+C:\Users\MSI THIN\OneDrive\ProgramacionWebII_VisualStudio\Railway Nube\Railway Nube\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\MSI THIN\OneDrive\ProgramacionWebII_VisualStudio\Railway Nube\Railway Nube\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\MSI THIN\OneDrive\ProgramacionWebII_VisualStudio\Railway Nube\Railway Nube\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\MSI THIN\OneDrive\ProgramacionWebII_VisualStudio\Railway Nube\Railway Nube\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\MSI THIN\OneDrive\ProgramacionWebII_VisualStudio\Railway Nube\Railway Nube\obj\Debug\net8.0\swae.build.ex.cache
+C:\Users\MSI THIN\OneDrive\ProgramacionWebII_VisualStudio\Railway Nube\Railway Nube\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\MSI THIN\OneDrive\ProgramacionWebII_VisualStudio\Railway Nube\Railway Nube\obj\Debug\net8.0\Railway .18DDFBC1.Up2Date
+C:\Users\MSI THIN\OneDrive\ProgramacionWebII_VisualStudio\Railway Nube\Railway Nube\obj\Debug\net8.0\Railway Nube.dll
+C:\Users\MSI THIN\OneDrive\ProgramacionWebII_VisualStudio\Railway Nube\Railway Nube\obj\Debug\net8.0\refint\Railway Nube.dll
+C:\Users\MSI THIN\OneDrive\ProgramacionWebII_VisualStudio\Railway Nube\Railway Nube\obj\Debug\net8.0\Railway Nube.pdb
+C:\Users\MSI THIN\OneDrive\ProgramacionWebII_VisualStudio\Railway Nube\Railway Nube\obj\Debug\net8.0\Railway Nube.genruntimeconfig.cache
+C:\Users\MSI THIN\OneDrive\ProgramacionWebII_VisualStudio\Railway Nube\Railway Nube\obj\Debug\net8.0\ref\Railway Nube.dll
